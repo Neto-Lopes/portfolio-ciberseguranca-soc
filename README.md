@@ -2,36 +2,59 @@ Olá! Eu sou Neto Lopes 👋
 
 🎯 Objetivo profissional
 
-Em formação na área de Segurança da Informação, com foco em me tornar Analista SOC Júnior.
+Profissional com formação em Redes de Computadores e pós-graduação em Segurança de Redes, direcionando minha carreira para Segurança da Informação, com foco em SOC, Blue Team e resposta a incidentes.
 
-📚 Formação e estudos
+🎓 Formação acadêmica
 
-- Tecnólogo em Redes de Computadores 
-- Hackers do Bem – Nivelamento e Básico concluídos.
-- Cisco Networking Academy – Introdução à Cibersegurança.
-- Cisco Networking Academy – Linux Unhatched.
-- Formação em fundamentos de segurança cibernética.
-- Estudos de Linux, Kali Linux e redes de computadores.
-- AWS – Formação em computação em nuvem e cibersegurança.
+- Tecnólogo em Redes de Computadores.
+- Pós-graduação em Segurança de Redes.
 
-🛠️ Tecnologias e ferramentas em estudo
+📜 Cursos concluídos
 
-- Linux
-- Kali Linux
-- Wireshark
-- Nmap
-- Redes de computadores
-- Segurança da Informação
-- Computação em nuvem AWS
+Cisco Networking Academy
 
-🔬 Projetos e laboratórios
+- Conceitos Básicos de Redes (Networking Basics).
+- Introdução à Segurança da Informação (Introduction to Cybersecurity).
 
-Este repositório será utilizado para documentar minha evolução técnica, exercícios práticos, laboratórios e projetos relacionados à Segurança da Informação.
+Programa Hackers do Bem
 
-🚀 Objetivo
+- Nivelamento – Concluído.
+- Básico – Concluído.
 
-Desenvolver conhecimentos práticos em monitoramento de segurança, análise de logs, identificação de ameaças e resposta a incidentes.
+📚 Cursos e treinamentos em andamento
+
+Cisco Networking Academy
+
+- Linux Unhatched.
+- Fundamentos de Segurança Cibernética (70 horas).
+
+IBM SkillsBuild
+
+- Gerenciamento de Dados e Computação em Nuvem.
+
+AWS
+
+- Bootcamp de Cibersegurança.
+
+🛠️ Tecnologias e conhecimentos
+
+- Redes de computadores.
+- Linux e Kali Linux.
+- Fundamentos de segurança da informação.
+- Segurança de redes.
+- Wireshark.
+- Nmap.
+- Computação em nuvem.
+- Fundamentos de cibersegurança.
+
+🔬 Laboratórios e projetos
+
+Este repositório reúne meus estudos, exercícios práticos, laboratórios e projetos relacionados à Segurança da Informação.
+
+🚀 Objetivo profissional
+
+Desenvolver habilidades em monitoramento de segurança, análise de logs, ferramentas SIEM, identificação de ameaças e resposta a incidentes, visando oportunidades como Analista SOC Júnior.
 
 ---
 
-Este portfólio está em constante atualização.
+Portfólio em constante evolução e atualização.
